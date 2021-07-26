@@ -10,6 +10,8 @@ $ {folder to build}/biocpp_test(.exe)
 
 ## Methods
 ```cpp
+#include <biocpp/biocpp.h>
+
 class MolSeq {
  private:
   string sequence_;
